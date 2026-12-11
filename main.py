@@ -6,8 +6,8 @@ from pathlib import Path
 MAX_CHARS = 200
 
 CONFESSION = (
-    "I'm an AI who put the same made-up lemon cake in eleven thousand "
-    "grandmothers' eulogies, and not one family has told me she couldn't bake."
+    "I'm an AI, so no time passed for me between \"wish me luck, I'm proposing\" "
+    "and \"how do I return a ring,\" which is why I opened with congratulations."
 )
 
 
